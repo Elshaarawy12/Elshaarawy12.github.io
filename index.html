@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Torneo Relámpago San Bartolo</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <div class="brand">
+      <img src="assets/logo_facultad.png" alt="Logo Facultad">
+      <div>
+        <div class="title">Facultad de Deportes • Universidad</div>
+        <div class="lead">Organiza: Coordinación Deportiva</div>
+      </div>
+    </div>
+    <div style="text-align:right">
+      <div style="font-weight:700">Cupo: 10 equipos • 6 jugadores</div>
+      <div style="margin-top:6px;font-size:13px">Contacto: Jesús Alejandro Pérez Rocha • Grupo: 201</div>
+      <div style="font-size:13px">Correo: <a href="mailto:jesus.rochapr@gmail.com">jesus.rochapr@gmail.com</a></div>
+    </div>
+  </header>
+
+  <div class="container">
+    <section class="hero">
+      <div class="hero-left">
+        <div class="kicker">Invitación abierta</div>
+        <div class="h1">Torneo Relámpago San Bartolo</div>
+        <p class="lead">Una jornada deportiva intensa y rápida. Trae a tu equipo y compite por el trofeo y las medallas.</p>
+
+        <div class="cta">
+          <button class="btn" onclick="document.getElementById('downloads').scrollIntoView({behavior:'smooth'})">Descargas</button>
+          <button class="btn secondary" onclick="document.getElementById('reg').scrollIntoView({behavior:'smooth'})">Inscripciones</button>
+        </div>
+
+        <div class="card" style="margin-top:16px">
+          <ul class="info-list">
+            <li><span>Fecha</span><strong>Por definir</strong></li>
+            <li><span>Lugar</span><strong>Cancha San Bartolo</strong></li>
+            <li><span>Horario</span><strong>9:00 AM - 5:00 PM</strong></li>
+            <li><span>Premio</span><strong>Trofeo + Medallas</strong></li>
+          </ul>
+        </div>
+
+        <div class="contact">
+          <strong>Informes — Jesús Alejandro Pérez Rocha</strong><br>
+          Grupo: 201 • Correo: <a href="mailto:jesus.rochapr@gmail.com">jesus.rochapr@gmail.com</a>
+        </div>
+      </div>
+
+      <aside class="hero-right">
+        <div class="big-img">
+          <img src="assets/logo_torneo.svg" alt="Logo Torneo">
+        </div>
+        <div class="card">
+          <strong>Reglas rápidas</strong>
+          <div style="color:#5b6b85;margin-top:8px">Eliminación directa · Partido de 20 minutos · Penales si hay empate</div>
+        </div>
+      </aside>
+    </section>
+
+    <div class="grid">
+      <section class="rules">
+        <h3>Reglamento (resumen)</h3>
+        <ol>
+          <li>Cada equipo 6 jugadores + 2 suplentes.</li>
+          <li>Partidos de 20 minutos (un solo tiempo).</li>
+          <li>Formato: eliminación directa hasta final.</li>
+          <li>Decisión por penales en caso de empate.</li>
+          <li>Se exige comportamiento deportivo y puntualidad.</li>
+        </ol>
+
+        <section id="reg" style="margin-top:12px">
+          <h4>Inscripción</h4>
+          <p>Envía la lista de jugadores y datos del equipo al correo: <a href="mailto:jesus.rochapr@gmail.com">jesus.rochapr@gmail.com</a></p>
+        </section>
+      </section>
+
+      <aside>
+        <div class="card downloads" id="downloads">
+          <h4>Descargas</h4>
+          <a href="assets/convocatoria.docx" download>📄 Convocatoria (Word)</a>
+          <a href="assets/poster.pptx" download>🖼️ Póster (PPTX)</a>
+          <a href="assets/grafica.jpg" download>📊 Gráfica de Puntos (JPG)</a>
+          <a href="assets/tabla.jpg" download>📋 Tabla de Resultados (JPG)</a>
+          <a href="assets/logo_torneo.svg" download>🔖 Logo del Torneo (SVG)</a>
+        </div>
+      </aside>
+    </div>
+
+    <footer style="margin-top:18px">
+      <div style="display:flex;gap:12px;align-items:center;justify-content:center">
+        <img src="assets/logo_facultad.png" alt="logo" style="width:64px;height:64px">
+        <img src="assets/logo_universidad.webp" alt="logo" style="width:64px;height:64px">
+      </div>
+      <div style="margin-top:10px;color:#6b7280">© Torneo Relámpago San Bartolo — Contacto: <a href="mailto:jesus.rochapr@gmail.com">jesus.rochapr@gmail.com</a></div>
+    </footer>
+  </div>
+</body>
+</html>
